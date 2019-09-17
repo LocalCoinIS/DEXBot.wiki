@@ -1,7 +1,7 @@
 ### 14.0 New Contributors Guide
 ## 14.1 Introduction
 
-**14.1.1** Hello new contributors, and welcome to DEXBot. We are a group that works on open source market making with the Bitshares DEX. Before you get started, please observe the following:
+**14.1.1** Hello new contributors, and welcome to DEXBot. We are a group that works on open source market making with the LocalCoin DEX. Before you get started, please observe the following:
 
 **14.1.2** For general information about DEXBot please join us on Telegram t.me/LocalCoinIS and visit the [Website](https://localcoin.is)
 
@@ -18,7 +18,7 @@
 
 ## 14.4 Contributor Covenant Code of Conduct
 **14.4.1** Please see https://github.com/bitshares/bitshares-ui/blob/develop/CODE_OF_CONDUCT.md
-This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, version 1.4
+This Code of Conduct is adapted from LocalCoin-UI and the Contributor Covenant, version 1.4
 
 ## 14.5 Development Process
 
