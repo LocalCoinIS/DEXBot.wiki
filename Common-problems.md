@@ -24,7 +24,7 @@
 > base58CheckDecode
 * **3.3.1** Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
 * **3.3.2** If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero. 
-For details see [here](https://github.com/Codaone/DEXBot/wiki/Config-File-Locations)
+For details see [here](https://github.com/LocalCoinIS/DEXBot/wiki/Config-File-Locations)
 
 ## **3.4** Upgrading and Installing problems
 

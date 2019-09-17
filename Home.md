@@ -21,14 +21,14 @@
 # **1.5** Usage
 **1.5.0.1** At this point the bot contains three strategies:
 
-**1.5.1** * **[Relative Orders](https://github.com/Codaone/DEXBot/wiki/The-Relative-Orders-strategy)**, which places a buy order below, and sell order above the supposed centre price. It is suitable for established and active markets with enough participants. EXtreme caution is advised in inactive and low-participance markets; the Relative Orders feature is very likely to make losses in these conditions.
+**1.5.1** * **[Relative Orders](https://github.com/LocalCoinIS/DEXBot/wiki/The-Relative-Orders-strategy)**, which places a buy order below, and sell order above the supposed centre price. It is suitable for established and active markets with enough participants. EXtreme caution is advised in inactive and low-participance markets; the Relative Orders feature is very likely to make losses in these conditions.
 
 <a href="https://ibb.co/hX3q4yK"><img src="https://i.ibb.co/KNT1fX9/Relative-Orders.png" alt="Relative-Orders" border="0"></a>
 
-**1.5.2** **[Staggered Orders](https://github.com/Codaone/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
+**1.5.2** **[Staggered Orders](https://github.com/LocalCoinIS/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
 
 <a href="https://ibb.co/RPRwtXL"><img src="https://i.ibb.co/k0NCzLY/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
 
-**1.5.3** **[King of The Hill](https://github.com/Codaone/DEXBot/wiki/The-King-Of-The-Hill-Strategy)**. KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread.
+**1.5.3** **[King of The Hill](https://github.com/LocalCoinIS/DEXBot/wiki/The-King-Of-The-Hill-Strategy)**. KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread.
 
 <a href="https://ibb.co/8rMtG8T"><img src="https://i.ibb.co/v31Rfzg/King-of-The-Hill.png" alt="King-of-The-Hill" border="0"></a>

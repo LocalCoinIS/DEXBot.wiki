@@ -22,7 +22,7 @@ sudo apt-get install qttools5-dev-tools
 Necessary commands:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/LocalCoinIS/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
@@ -43,7 +43,7 @@ $ pip install -r requirements.txt
 
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/LocalCoinIS/DEXBot.git dexbot
 $ cd dexbot   
 $ pip3 install --user -e .                  (the dot included)
 ```
@@ -116,7 +116,7 @@ $ dexbot-cli run
 
 **18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client. [See 43 seconds onwards of this video to see how to find and copy your active private key.](https://www.youtube.com/watch?time_continue=43&v=Rk9CI2sVNbs)
 
-**18.5.6** See the [BitShares Active Private Key Guide here](https://github.com/Codaone/DEXBot/wiki/BitShares-Active-Private-Key-Guide) for finding your private active key in your BitShares wallet. 
+**18.5.6** See the [BitShares Active Private Key Guide here](https://github.com/LocalCoinIS/DEXBot/wiki/BitShares-Active-Private-Key-Guide) for finding your private active key in your BitShares wallet. 
 
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
@@ -142,4 +142,4 @@ $ make install-user
 **18.8.2** Repeat installation process
 
 ## 18.9 Troubleshooting
-**18.9.1** Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
+**18.9.1** Have a look at [common problems](https://github.com/LocalCoinIS/DEXBot/wiki/Common-problems).

@@ -13,7 +13,7 @@
 ## **9.3.1** Create a personal Github repository
 **9.3.1.1** Create a personal GitHub repo
 
-**9.3.1.2** Clone DEXBot to your personal repository by going to https://github.com/Codaone/DEXBot and pressing _"Fork"_. Not _"Clone or download"_, but _"Fork"_.
+**9.3.1.2** Clone DEXBot to your personal repository by going to https://github.com/LocalCoinIS/DEXBot and pressing _"Fork"_. Not _"Clone or download"_, but _"Fork"_.
 
 **9.4** Now that you have a public repository, you must pair it with a local copy on your computer:
 
